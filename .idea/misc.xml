@@ -3,10 +3,7 @@
   <component name="BunSettings">
     <option name="bunPath" value="$APPLICATION_CONFIG_DIR$/node/versions/26.7.0/bin/bun" />
   </component>
-  <component name="GHAISettings">{}</component>
-  <component name="GithubDefaultAccount">
-    <option name="defaultAccountId" value="47cf0c23-7044-4eb2-915b-4f4982774391" />
-  </component>
+  <component name="GHAISettings"><![CDATA[{}]]></component>
   <component name="JunieProject">{}</component>
   <component name="MaliciousPackageCheckinHandlerState">
     <option name="packageCheck" value="true" />
@@ -30,6 +27,7 @@
   <component name="ProjectResources">
     <xml-schema-version>XMLSchema_1_1</xml-schema-version>
   </component>
+  <component name="ProjectRootManager" version="2" />
   <component name="SvnConfiguration">
     <configuration>$USER_HOME$/.subversion</configuration>
   </component>
