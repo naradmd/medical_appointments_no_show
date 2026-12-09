@@ -1,0 +1,2132 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0912.1023                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='103da777054e59f5447df4a6282e23f48ea93ec1831852c25f7b277cf7712f77' _.fcp.WorkbookFingerprinting.true...creator-author-id='103da777054e59f5447df4a6282e23f48ea93ec1831852c25f7b277cf7712f77' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='9d9acf605103febd2dd4acc203f06673d619a019a7248ae465f79a718725c79b' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='9d9acf605103febd2dd4acc203f06673d619a019a7248ae465f79a718725c79b' original-version='18.1' source-build='2026.2.3 (20262.26.0912.1023)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelRelationshipPerfOptions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='patient_information+ (project)' inline='true' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.1mihs760ar8a201ar34b11l79iw0'>
+            <connection authentication='username-password' class='postgres' dbname='project' one-time-sql='' port='5432' server='localhost' username='postgres' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='patient_information' table='[public].[patient_information]' type='table' />
+          <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='time_information' table='[public].[time_information]' type='table' />
+          <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='weather_information' table='[public].[weather_information]' type='table' />
+        </relation>
+        <cols>
+          <map key='[SMS_received]' value='[patient_information].[SMS_received]' />
+          <map key='[age]' value='[patient_information].[age]' />
+          <map key='[appointment_date]' value='[time_information].[appointment_date]' />
+          <map key='[appointment_hour]' value='[time_information].[appointment_hour]' />
+          <map key='[appointment_id (time_information)]' value='[time_information].[appointment_id]' />
+          <map key='[appointment_id (weather_information)]' value='[weather_information].[appointment_id]' />
+          <map key='[appointment_id]' value='[patient_information].[appointment_id]' />
+          <map key='[appointment_month]' value='[time_information].[appointment_month]' />
+          <map key='[appointment_shift]' value='[time_information].[appointment_shift]' />
+          <map key='[appointment_time]' value='[time_information].[appointment_time]' />
+          <map key='[appointment_year]' value='[time_information].[appointment_year]' />
+          <map key='[average_rain_day]' value='[weather_information].[average_rain_day]' />
+          <map key='[average_temp_day]' value='[weather_information].[average_temp_day]' />
+          <map key='[date_of_birth]' value='[patient_information].[date_of_birth]' />
+          <map key='[entry_service_date]' value='[patient_information].[entry_service_date]' />
+          <map key='[gender]' value='[patient_information].[gender]' />
+          <map key='[heat_intensity]' value='[weather_information].[heat_intensity]' />
+          <map key='[max_rain_day]' value='[weather_information].[max_rain_day]' />
+          <map key='[max_temp_day]' value='[weather_information].[max_temp_day]' />
+          <map key='[no_show]' value='[patient_information].[no_show]' />
+          <map key='[over_60_years_old]' value='[patient_information].[over_60_years_old]' />
+          <map key='[patient_needs_companion]' value='[patient_information].[patient_needs_companion]' />
+          <map key='[rain_intensity]' value='[weather_information].[rain_intensity]' />
+          <map key='[rainy_day_before]' value='[weather_information].[rainy_day_before]' />
+          <map key='[specialty]' value='[patient_information].[specialty]' />
+          <map key='[storm_day_before]' value='[weather_information].[storm_day_before]' />
+          <map key='[under_12_years_old]' value='[patient_information].[under_12_years_old]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>appointment_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[appointment_id]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>appointment_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_of_birth</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[date_of_birth]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>date_of_birth</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>under_12_years_old</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[under_12_years_old]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>under_12_years_old</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>over_60_years_old</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[over_60_years_old]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>over_60_years_old</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>entry_service_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[entry_service_date]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>entry_service_date</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>specialty</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[specialty]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>specialty</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>patient_needs_companion</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[patient_needs_companion]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>patient_needs_companion</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SMS_received</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[SMS_received]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>SMS_received</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>no_show</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[no_show]</local-name>
+            <parent-name>[patient_information]</parent-name>
+            <remote-alias>no_show</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[patient_information_233893BE66084F74A6165298DF6BD8E0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[appointment_id (time_information)]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_id</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[appointment_date]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_date</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_time</remote-name>
+            <remote-type>134</remote-type>
+            <local-name>[appointment_time]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_time</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Hour</aggregation>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[appointment_year]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_year</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[appointment_month]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_month</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_shift</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[appointment_shift]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_shift</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_hour</remote-name>
+            <remote-type>134</remote-type>
+            <local-name>[appointment_hour]</local-name>
+            <parent-name>[time_information]</parent-name>
+            <remote-alias>appointment_hour</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Hour</aggregation>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <object-id>[time_information_4E19795DD3964A11B1D62DFF09F247D9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>appointment_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[appointment_id (weather_information)]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>appointment_id</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>average_temp_day</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[average_temp_day]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>average_temp_day</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>average_rain_day</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[average_rain_day]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>average_rain_day</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>max_temp_day</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[max_temp_day]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>max_temp_day</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>max_rain_day</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[max_rain_day]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>max_rain_day</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rainy_day_before</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[rainy_day_before]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>rainy_day_before</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>storm_day_before</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[storm_day_before]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>storm_day_before</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rain_intensity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[rain_intensity]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>rain_intensity</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>heat_intensity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[heat_intensity]</local-name>
+            <parent-name>[weather_information]</parent-name>
+            <remote-alias>heat_intensity</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[weather_information_72C109376D674B05B5E6A1F7073D69D4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='weekday' datatype='string' name='[Calculation_0375215111880704]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='DATENAME(&apos;weekday&apos;, [appointment_date])' />
+      </column>
+      <column caption='Season' datatype='string' name='[Calculation_0375215112683521]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='CASE DATEPART(&apos;month&apos;, [appointment_date])&#13;&#10;&#13;&#10;WHEN 12 THEN &quot;Winter&quot;&#13;&#10;WHEN 1 THEN &quot;Winter&quot;&#13;&#10;WHEN 2 THEN &quot;Winter&quot;&#13;&#10;&#13;&#10;WHEN 3 THEN &quot;Spring&quot;&#13;&#10;WHEN 4 THEN &quot;Spring&quot;&#13;&#10;WHEN 5 THEN &quot;Spring&quot;&#13;&#10;&#13;&#10;WHEN 6 THEN &quot;Summer&quot;&#13;&#10;WHEN 7 THEN &quot;Summer&quot;&#13;&#10;WHEN 8 THEN &quot;Summer&quot;&#13;&#10;&#13;&#10;WHEN 9 THEN &quot;Autumn&quot;&#13;&#10;WHEN 10 THEN &quot;Autumn&quot;&#13;&#10;WHEN 11 THEN &quot;Autumn&quot;&#13;&#10;&#13;&#10;END' />
+      </column>
+      <column caption='Hour' datatype='integer' name='[Calculation_0375215115374594]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='DATEPART(&apos;hour&apos;, [appointment_hour])' />
+      </column>
+      <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([appointment_id])' />
+      </column>
+      <column aggregation='Avg' caption='Attended' datatype='integer' name='[Calculation_0418645481652225]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [no_show] = &quot;no&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+      </column>
+      <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+      </column>
+      <column caption='Age Group' datatype='string' name='[Calculation_0418645494345733]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [age] &lt; 12 THEN &quot;&lt;12&quot;&#13;&#10;ELSEIF [age] &lt;= 26 THEN &quot;12-26&quot;&#13;&#10;ELSEIF [age] &lt;= 40 THEN &quot;27-40&quot;&#13;&#10;ELSEIF [age] &lt;= 60 THEN &quot;41-60&quot;&#13;&#10;ELSE &quot;&gt;60&quot;&#13;&#10;END' />
+      </column>
+      <column caption='SMS received' datatype='real' name='[SMS_received]' role='measure' type='quantitative' />
+      <column caption='patient_information' datatype='table' name='[__tableau_internal_object_id__].[patient_information_233893BE66084F74A6165298DF6BD8E0]' role='measure' type='quantitative' />
+      <column caption='time_information' datatype='table' name='[__tableau_internal_object_id__].[time_information_4E19795DD3964A11B1D62DFF09F247D9]' role='measure' type='quantitative' />
+      <column caption='weather_information' datatype='table' name='[__tableau_internal_object_id__].[weather_information_72C109376D674B05B5E6A1F7073D69D4]' role='measure' type='quantitative' />
+      <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+      <column caption='Appointment Date' datatype='date' name='[appointment_date]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Appointment Id (Time Information)' datatype='integer' name='[appointment_id (time_information)]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Appointment Id (Weather Information)' datatype='integer' name='[appointment_id (weather_information)]' role='dimension' type='ordinal' />
+      <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+      <column caption='Appointment Month' datatype='string' name='[appointment_month]' role='dimension' type='nominal' />
+      <column caption='Appointment Shift' datatype='string' name='[appointment_shift]' role='dimension' type='nominal' />
+      <column caption='Appointment Time' datatype='datetime' name='[appointment_time]' role='dimension' type='ordinal' />
+      <column caption='Appointment Year' datatype='string' name='[appointment_year]' role='dimension' type='nominal' />
+      <column caption='Average Rain Day' datatype='real' name='[average_rain_day]' role='dimension' type='quantitative' />
+      <column caption='Average Temp Day' datatype='real' name='[average_temp_day]' role='dimension' type='quantitative' />
+      <column caption='Date Of Birth' datatype='date' name='[date_of_birth]' role='dimension' type='ordinal' />
+      <column caption='Entry Service Date' datatype='date' name='[entry_service_date]' role='dimension' type='ordinal' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;F&quot;' value='Female' />
+          <alias key='&quot;M&quot;' value='Male' />
+        </aliases>
+      </column>
+      <column caption='Heat Intensity' datatype='string' name='[heat_intensity]' role='dimension' type='nominal' />
+      <column caption='Max Rain Day' datatype='real' name='[max_rain_day]' role='dimension' type='quantitative' />
+      <column caption='Max Temp Day' datatype='real' name='[max_temp_day]' role='dimension' type='quantitative' />
+      <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+      <column caption='Over 60 Years Old' datatype='real' name='[over_60_years_old]' role='measure' type='quantitative' />
+      <column caption='Patient Needs Companion' datatype='string' name='[patient_needs_companion]' role='dimension' type='nominal' />
+      <column caption='Rain Intensity' datatype='string' name='[rain_intensity]' role='dimension' type='nominal' />
+      <column caption='Rainy Day Before' datatype='real' name='[rainy_day_before]' role='measure' type='quantitative' />
+      <column caption='Specialty' datatype='string' name='[specialty]' role='dimension' type='nominal' />
+      <column caption='Storm Day Before' datatype='real' name='[storm_day_before]' role='measure' type='quantitative' />
+      <column caption='Under 12 Years Old' datatype='real' name='[under_12_years_old]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_0375215112683521]' derivation='None' name='[none:Calculation_0375215112683521:nk]' pivot='key' type='nominal' />
+      <column-instance column='[gender]' derivation='None' name='[none:gender:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#2abfca'>
+              <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</bucket>
+            </map>
+            <map to='#f5888e'>
+              <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]&quot;</bucket>
+            </map>
+            <map to='#f9898b'>
+              <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:gender:nk]' type='palette'>
+            <map to='#1fb6c2'>
+              <bucket>&quot;M&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#f9898b'>
+              <bucket>&quot;F&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_0375215112683521:nk]&#10;[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <multibucket>
+                <bucket>&quot;Winter&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#59a14f'>
+              <multibucket>
+                <bucket>&quot;Spring&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#8cd17d'>
+              <multibucket>
+                <bucket>&quot;Spring&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#a0cbe8'>
+              <multibucket>
+                <bucket>&quot;Winter&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#b6992d'>
+              <multibucket>
+                <bucket>&quot;Summer&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#f1ce63'>
+              <multibucket>
+                <bucket>&quot;Summer&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#f28e2b'>
+              <multibucket>
+                <bucket>&quot;Autumn&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#ffbe7d'>
+              <multibucket>
+                <bucket>&quot;Autumn&quot;</bucket>
+                <bucket>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Azerbaijan&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='patient_information' id='patient_information_233893BE66084F74A6165298DF6BD8E0'>
+            <properties context=''>
+              <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='patient_information' table='[public].[patient_information]' type='table' />
+            </properties>
+          </object>
+          <object caption='time_information' id='time_information_4E19795DD3964A11B1D62DFF09F247D9'>
+            <properties context=''>
+              <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='time_information' table='[public].[time_information]' type='table' />
+            </properties>
+          </object>
+          <object caption='weather_information' id='weather_information_72C109376D674B05B5E6A1F7073D69D4'>
+            <properties context=''>
+              <relation connection='postgres.1mihs760ar8a201ar34b11l79iw0' name='weather_information' table='[public].[weather_information]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[appointment_id]' />
+              <expression op='[appointment_id (time_information)]' />
+            </expression>
+            <first-end-point is-db-set-unique-key='true' object-id='patient_information_233893BE66084F74A6165298DF6BD8E0' unique-key='true' />
+            <second-end-point object-id='time_information_4E19795DD3964A11B1D62DFF09F247D9' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[appointment_id]' />
+              <expression op='[appointment_id (weather_information)]' />
+            </expression>
+            <first-end-point is-db-set-unique-key='true' object-id='patient_information_233893BE66084F74A6165298DF6BD8E0' unique-key='true' />
+            <second-end-point object-id='weather_information_72C109376D674B05B5E6A1F7073D69D4' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_5C89295AFA814A968DCB75B9F6773D0B]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='App&amp;No-show Trend' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Measure Names' />
+        <param name='target' value='App&amp;No-show Trend' />
+      </command>
+    </action>
+    <action caption='Highlight 1 (generated) 1' name='[Action2_D65EBC71D19A446D88664B0C6199642B]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='App&amp;No-show by Age' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Measure Names' />
+        <param name='target' value='App&amp;No-show by Age' />
+      </command>
+    </action>
+    <action caption='Highlight 2 (generated)' name='[Action3_82747ECBE1274351AB25662BB539A833]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='season' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Season,Measure Names' />
+        <param name='target' value='season' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='App&amp;No-show Trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Appointment and No-show Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column caption='Appointment Year' datatype='string' name='[appointment_year]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[appointment_year]' derivation='None' name='[none:appointment_year:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+            <format attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk] + [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk])</rows>
+        <cols>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</cols>
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;2017&quot;</value>
+                <value>12564</value>
+                <value>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{FBDCBFFF-D433-44BB-839F-08AA612463BC}' />
+    </worksheet>
+    <worksheet name='App&amp;No-show by Age'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Appointment Distribution by Age Group</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Age Group' datatype='string' name='[Calculation_0418645494345733]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [age] &lt; 12 THEN &quot;&lt;12&quot;&#13;&#10;ELSEIF [age] &lt;= 26 THEN &quot;12-26&quot;&#13;&#10;ELSEIF [age] &lt;= 40 THEN &quot;27-40&quot;&#13;&#10;ELSEIF [age] &lt;= 60 THEN &quot;41-60&quot;&#13;&#10;ELSE &quot;&gt;60&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column caption='Appointment Year' datatype='string' name='[appointment_year]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645494345733]' derivation='None' name='[none:Calculation_0418645494345733:nk]' pivot='key' type='nominal' />
+            <column-instance column='[appointment_year]' derivation='None' name='[none:appointment_year:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;&lt;12&quot;</bucket>
+              <bucket>&quot;12-26&quot;</bucket>
+              <bucket>&quot;27-40&quot;</bucket>
+              <bucket>&quot;41-60&quot;</bucket>
+              <bucket>&quot;&gt;60&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' scope='cols' value='false' />
+            <encoding attr='space' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' field-type='quantitative' fold='true' scope='cols' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+            <format attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='right' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='right' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='right' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</rows>
+        <cols>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk] + [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk])</cols>
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;2017&quot;</value>
+                <value>12564</value>
+                <value>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='1' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;&lt;12&quot;</value>
+                <value>21244</value>
+                <value>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='2' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]</field>
+                  <field>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;27-40&quot;</value>
+                <value>3947</value>
+                <value>&quot;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{EDF8E789-DB76-455E-9B65-9A69BEDAB0C9}' />
+    </worksheet>
+    <worksheet name='Attended'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column aggregation='Avg' caption='Attended' datatype='integer' name='[Calculation_0418645481652225]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;no&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column-instance column='[Calculation_0418645481652225]' derivation='Avg' name='[avg:Calculation_0418645481652225:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645481652225]' derivation='Sum' name='[sum:Calculation_0418645481652225:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645481652225:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645481652225:qk]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645481652225:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645481652225:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='14'>Attended </run>
+                <run fontcolor='#e15759' fontname='Benton Sans Book' fontsize='18'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645481652225:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C706E0B7-698D-4E7F-86F8-EF551778C499}' />
+    </worksheet>
+    <worksheet name='No-show'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='14'>No-show </run>
+                <run fontcolor='#e15759' fontname='Benton Sans Book' fontsize='18'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F608EA68-12BA-4B35-B76E-54F8E891BF56}' />
+    </worksheet>
+    <worksheet name='No-show Rate'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='14'>No-show Rate</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{6EF7B0DE-D35E-40E1-AE37-9038958F72B5}' />
+    </worksheet>
+    <worksheet name='No-show by female&amp;age'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Age Group' datatype='string' name='[Calculation_0418645494345733]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [age] &lt; 12 THEN &quot;&lt;12&quot;&#13;&#10;ELSEIF [age] &lt;= 26 THEN &quot;12-26&quot;&#13;&#10;ELSEIF [age] &lt;= 40 THEN &quot;27-40&quot;&#13;&#10;ELSEIF [age] &lt;= 60 THEN &quot;41-60&quot;&#13;&#10;ELSE &quot;&gt;60&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;F&quot;' value='Female' />
+                <alias key='&quot;M&quot;' value='Male' />
+              </aliases>
+            </column>
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645494345733]' derivation='None' name='[none:Calculation_0418645494345733:nk]' pivot='key' type='nominal' />
+            <column-instance column='[gender]' derivation='None' name='[none:gender:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;&lt;12&quot;</bucket>
+              <bucket>&quot;12-26&quot;</bucket>
+              <bucket>&quot;27-40&quot;</bucket>
+              <bucket>&quot;41-60&quot;</bucket>
+              <bucket>&quot;&gt;60&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:gender:nk]' />
+              <groupfilter function='union'>
+                <groupfilter function='member' level='[none:gender:nk]' member='%null%' />
+                <groupfilter function='member' level='[none:gender:nk]' member='&quot;M&quot;' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]' value='124' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' max='0.13' min='0.070000000000000007' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#f1e6e7</color>
+                <color>#f1dcdd</color>
+                <color>#f2d1d3</color>
+                <color>#f2c7c9</color>
+                <color>#f3bcbf</color>
+                <color>#f3b2b6</color>
+                <color>#f3a7ac</color>
+                <color>#f49da2</color>
+                <color>#f49298</color>
+                <color>#f5888e</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</rows>
+        <cols>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk] * [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk])</cols>
+      </table>
+      <simple-id uuid='{696C1239-5D9F-4FC4-B291-5BFD2F72D315}' />
+    </worksheet>
+    <worksheet name='No-show by male&amp;age'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Age Group' datatype='string' name='[Calculation_0418645494345733]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [age] &lt; 12 THEN &quot;&lt;12&quot;&#13;&#10;ELSEIF [age] &lt;= 26 THEN &quot;12-26&quot;&#13;&#10;ELSEIF [age] &lt;= 40 THEN &quot;27-40&quot;&#13;&#10;ELSEIF [age] &lt;= 60 THEN &quot;41-60&quot;&#13;&#10;ELSE &quot;&gt;60&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;F&quot;' value='Female' />
+                <alias key='&quot;M&quot;' value='Male' />
+              </aliases>
+            </column>
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645494345733]' derivation='None' name='[none:Calculation_0418645494345733:nk]' pivot='key' type='nominal' />
+            <column-instance column='[gender]' derivation='None' name='[none:gender:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;&lt;12&quot;</bucket>
+              <bucket>&quot;12-26&quot;</bucket>
+              <bucket>&quot;27-40&quot;</bucket>
+              <bucket>&quot;41-60&quot;</bucket>
+              <bucket>&quot;&gt;60&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:gender:nk]' />
+              <groupfilter function='union'>
+                <groupfilter function='member' level='[none:gender:nk]' member='%null%' />
+                <groupfilter function='member' level='[none:gender:nk]' member='&quot;F&quot;' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]' value='124' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' min='0.080000000000000002' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#daebed</color>
+                <color>#c4e6e9</color>
+                <color>#aee1e5</color>
+                <color>#99dce1</color>
+                <color>#85d7dd</color>
+                <color>#72d2d9</color>
+                <color>#5fcdd5</color>
+                <color>#4cc8d1</color>
+                <color>#3bc3cd</color>
+                <color>#2abfca</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0418645494345733:nk]</rows>
+        <cols>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:gender:nk] * [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk])</cols>
+      </table>
+      <simple-id uuid='{AB93CEEB-6DC7-4765-B1F0-56479EBDB96D}' />
+    </worksheet>
+    <worksheet name='Sheet 14'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1F496893-3CAA-414B-B0BF-577108E4EA87}' />
+    </worksheet>
+    <worksheet name='Total'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='14'>Total appointments</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{66561B97-789F-4533-BDC8-E1EE8D652495}' />
+    </worksheet>
+    <worksheet name='Year × Month Appointment Heatmap'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column caption='Appointment Month' datatype='string' name='[appointment_month]' role='dimension' type='nominal' />
+            <column caption='Appointment Year' datatype='string' name='[appointment_year]' role='dimension' type='nominal' />
+            <column-instance column='[appointment_month]' derivation='None' name='[none:appointment_month:nk]' pivot='key' type='nominal' />
+            <column-instance column='[appointment_year]' derivation='None' name='[none:appointment_year:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#dcebec</color>
+                <color>#c9e5e7</color>
+                <color>#b6dfe3</color>
+                <color>#a4dade</color>
+                <color>#92d4da</color>
+                <color>#81ced5</color>
+                <color>#70c9d0</color>
+                <color>#60c3cc</color>
+                <color>#51bec7</color>
+                <color>#43b9c3</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_year:nk]</rows>
+        <cols>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_month:nk]</cols>
+      </table>
+      <simple-id uuid='{4A38711C-D063-4F57-9F20-FD596FEA6519}' />
+    </worksheet>
+    <worksheet name='hour'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Appointment Distribution by Hour</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column caption='Appointment Time' datatype='datetime' name='[appointment_time]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[appointment_time]' derivation='Hour-Trunc' name='[thr:appointment_time:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[thr:appointment_time:qk]' scope='cols' value='' />
+            <format attr='title' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' scope='rows' value='' />
+            <format attr='width' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' value='32' />
+            <format attr='width' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' value='32' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#daebed</color>
+                <color>#c4e6e9</color>
+                <color>#aee1e5</color>
+                <color>#99dce1</color>
+                <color>#85d7dd</color>
+                <color>#72d2d9</color>
+                <color>#5fcdd5</color>
+                <color>#4cc8d1</color>
+                <color>#3bc3cd</color>
+                <color>#2abfca</color>
+              </color-palette>
+            </encoding>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#dcebec</color>
+                <color>#c9e5e7</color>
+                <color>#b6dfe3</color>
+                <color>#a4dade</color>
+                <color>#92d4da</color>
+                <color>#81ced5</color>
+                <color>#70c9d0</color>
+                <color>#60c3cc</color>
+                <color>#51bec7</color>
+                <color>#43b9c3</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk] + [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk])</rows>
+        <cols>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[thr:appointment_time:qk]</cols>
+      </table>
+      <simple-id uuid='{26FA4E53-3878-4C7D-AD8C-E1A364227CEA}' />
+    </worksheet>
+    <worksheet name='season'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='Season' datatype='string' name='[Calculation_0375215112683521]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='CASE DATEPART(&apos;month&apos;, [appointment_date])&#13;&#10;&#13;&#10;WHEN 12 THEN &quot;Winter&quot;&#13;&#10;WHEN 1 THEN &quot;Winter&quot;&#13;&#10;WHEN 2 THEN &quot;Winter&quot;&#13;&#10;&#13;&#10;WHEN 3 THEN &quot;Spring&quot;&#13;&#10;WHEN 4 THEN &quot;Spring&quot;&#13;&#10;WHEN 5 THEN &quot;Spring&quot;&#13;&#10;&#13;&#10;WHEN 6 THEN &quot;Summer&quot;&#13;&#10;WHEN 7 THEN &quot;Summer&quot;&#13;&#10;WHEN 8 THEN &quot;Summer&quot;&#13;&#10;&#13;&#10;WHEN 9 THEN &quot;Autumn&quot;&#13;&#10;WHEN 10 THEN &quot;Autumn&quot;&#13;&#10;WHEN 11 THEN &quot;Autumn&quot;&#13;&#10;&#13;&#10;END' />
+            </column>
+            <column caption='Total appointments' datatype='integer' name='[Calculation_0418645476564992]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([appointment_id])' />
+            </column>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Appointment Date' datatype='date' name='[appointment_date]' role='dimension' type='ordinal' />
+            <column caption='Appointment Id' datatype='integer' name='[appointment_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0375215112683521]' derivation='None' name='[none:Calculation_0375215112683521:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Sum' name='[sum:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0418645476564992]' derivation='User' name='[usr:Calculation_0418645476564992:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Winter&quot;</bucket>
+              <bucket>&quot;Spring&quot;</bucket>
+              <bucket>&quot;Summer&quot;</bucket>
+              <bucket>&quot;Autumn&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]' />
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f5a9ab' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]' />
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f5a9ab' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]' />
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' />
+              <text column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#f5a9ab' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk] + [federated.1lavw9s1fvpeg21a2e1xp1xremqb].[sum:Calculation_0418645484974084:qk])</rows>
+        <cols>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]</cols>
+      </table>
+      <simple-id uuid='{18CAC9D7-6B3D-462D-9480-2D0DF65772AF}' />
+    </worksheet>
+    <worksheet name='weekday'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='patient_information+ (project)' name='federated.1lavw9s1fvpeg21a2e1xp1xremqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lavw9s1fvpeg21a2e1xp1xremqb'>
+            <column caption='weekday' datatype='string' name='[Calculation_0375215111880704]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='DATENAME(&apos;weekday&apos;, [appointment_date])' />
+            </column>
+            <column aggregation='Avg' caption='No-show' datatype='integer' name='[Calculation_0418645484974084]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [no_show] = &quot;yes&quot; THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column caption='Appointment Date' datatype='date' name='[appointment_date]' role='dimension' type='ordinal' />
+            <column caption='Appointment Shift' datatype='string' name='[appointment_shift]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0418645484974084]' derivation='Avg' name='[avg:Calculation_0418645484974084:qk]' pivot='key' type='quantitative' />
+            <column caption='No Show' datatype='string' name='[no_show]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0375215111880704]' derivation='None' name='[none:Calculation_0375215111880704:nk]' pivot='key' type='nominal' />
+            <column-instance column='[appointment_shift]' derivation='None' name='[none:appointment_shift:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215111880704:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Monday&quot;</bucket>
+              <bucket>&quot;Tuesday&quot;</bucket>
+              <bucket>&quot;Thursday&quot;</bucket>
+              <bucket>&quot;Wednesday&quot;</bucket>
+              <bucket>&quot;Friday&quot;</bucket>
+              <bucket>&quot;Saturday&quot;</bucket>
+              <bucket>&quot;Sunday&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <manual-sort column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_shift:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;morning&quot;</bucket>
+              <bucket>&quot;afternoon&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#dcebec</color>
+                <color>#c9e5e7</color>
+                <color>#b6dfe3</color>
+                <color>#a4dade</color>
+                <color>#92d4da</color>
+                <color>#81ced5</color>
+                <color>#70c9d0</color>
+                <color>#60c3cc</color>
+                <color>#51bec7</color>
+                <color>#43b9c3</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215111880704:nk]</rows>
+        <cols>[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:appointment_shift:nk]</cols>
+      </table>
+      <simple-id uuid='{FCF46470-EB79-4EA3-B915-9157DB7B84D4}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Total'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{5185DFFB-BD65-4BEA-B1AE-393B8522EE44}' />
+    </window>
+    <window class='worksheet' name='Attended'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{36D686B6-1E35-4730-9965-3A286131FCAF}' />
+    </window>
+    <window class='worksheet' name='No-show'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{082FAC42-65A9-4802-B7AD-781FAE99055C}' />
+    </window>
+    <window class='worksheet' name='No-show Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='161'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{B8FD5268-5226-4CB4-BF02-83FF3CA370DE}' />
+    </window>
+    <window class='worksheet' name='App&amp;No-show Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{6931F643-80DE-43B7-BCCF-DC2069A2D275}' />
+    </window>
+    <window class='worksheet' name='App&amp;No-show by Age'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{ECCDAD7D-5AE5-41F9-B58D-CC3D77D5F16B}' />
+    </window>
+    <window class='worksheet' name='No-show by female&amp;age'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{584064DF-3C1A-4046-91A2-9A608695D13C}' />
+    </window>
+    <window class='worksheet' name='No-show by male&amp;age'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E9B111F9-9A13-4781-8000-5035BF44A98D}' />
+    </window>
+    <window class='worksheet' name='Year × Month Appointment Heatmap'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[usr:Calculation_0418645476564992:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{209F4923-7E29-409F-8543-D680FCACE4E4}' />
+    </window>
+    <window class='worksheet' name='weekday'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[avg:Calculation_0418645484974084:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{72CA55DC-2494-4CDC-8A9E-FEE32A12C80F}' />
+    </window>
+    <window class='worksheet' maximized='true' name='hour'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7E6F7BDD-55FD-4DE8-86D7-C4DCD6555A56}' />
+    </window>
+    <window class='worksheet' name='season'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[none:Calculation_0375215112683521:nk]&#10;[federated.1lavw9s1fvpeg21a2e1xp1xremqb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{0D63F2AE-F672-4B14-BCB1-B635AAEA7019}' />
+    </window>
+    <window class='worksheet' name='Sheet 14'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8B60CBA6-27E5-4777-82CB-431E86E97598}' />
+    </window>
+  </windows>
+</workbook>
